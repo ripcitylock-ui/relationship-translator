@@ -40,6 +40,10 @@ build/Release
 # Dependency directories
 node_modules/
 jspm_packages/
+.expo/
+.expo-shared/
+web-build/
+expo-env.d.ts
 
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
